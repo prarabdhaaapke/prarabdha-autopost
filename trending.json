@@ -1,5 +1,5 @@
 {
- "fetched_on": "2026-12-03",
- "music_error": "GET ig_audio -> 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AXHHbDjKdF-b7wM6fnn2eub\"}}",
- "original_sound_error": "GET ig_audio -> 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"ABoGMWkCBkk7pbmefoWgj3t\"}}"
+ "fetched_on": "2026-12-04",
+ "music_error": "GET ig_audio -> 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AeF6ywYqM0V9ZnfLM8uXsuX\"}}",
+ "original_sound_error": "GET ig_audio -> 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AhXEO5ogr7PXJZI384-dwE7\"}}"
 }
