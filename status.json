@@ -1,6 +1,6 @@
 {
  "token_ok": false,
- "error": "GET 17841443448260782 -> 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AYhj6dOSWes287nO9J_g7Y6\"}}",
+ "error": "GET 17841443448260782 -> 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AQ-X3_ssk2UPgpCQ-j3T8Kv\"}}",
  "api": "graph.facebook.com",
- "checked_on": "2026-12-08"
+ "checked_on": "2026-12-09"
 }
